@@ -12,7 +12,7 @@ Ashworth University - Brampton, ON 2005 to 2007
 SKILLS Technical Writing (10+ years) 
 LINKS http://garyskeete.wordpress.com 
 MILITARY SERVICE 
-Service Country: Canada Branch: Canadian Armed Forces Rank: Non Commissioned Member Under application disabled but willing to work from home as coder programmer ongoing submissions 
+Service Country: Canada Branch: Canadian Armed Forces Rank: Non Commissioned Member - Officer in Training Under application disabled but willing to work from home as coder programmer ongoing submissions 
 AWARDS 
 Certificate of Recognition 
 June 2015 Conservative Party 
